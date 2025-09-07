@@ -1,0 +1,8 @@
+Technologies Used:
+	Programming Language: C++
+	Development Environment: Visual Studio 2010
+	Algorithm: Hidden Markov Model (HMM) for speech recognition
+Known Issues
+	May require noise-free environments for accurate voice recognition.
+Dependency:
+	you should have SFML downloaded in you system for GUI part.

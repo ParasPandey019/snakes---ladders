@@ -1,0 +1,21 @@
+﻿Build started 12-11-2024 03:56:32 PM.
+     1>Project "C:\Users\altair\Downloads\244101030_digitrecognition\Assignment 8\ob_seq\ob_seq\ob_seq.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Creating "Debug\ob_seq.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         All outputs are up-to-date.
+         All outputs are up-to-date.
+       ManifestResourceCompile:
+         All outputs are up-to-date.
+       Link:
+         All outputs are up-to-date.
+       Manifest:
+         All outputs are up-to-date.
+       FinalizeBuildStatus:
+         Deleting file "Debug\ob_seq.unsuccessfulbuild".
+         Touching "Debug\ob_seq.lastbuildstate".
+     1>Done Building Project "C:\Users\altair\Downloads\244101030_digitrecognition\Assignment 8\ob_seq\ob_seq\ob_seq.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.10

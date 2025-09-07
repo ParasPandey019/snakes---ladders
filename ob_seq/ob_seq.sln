@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ob_seq", "ob_seq\ob_seq.vcxproj", "{30525C6E-569E-446B-87AC-B1D6CE9FA81C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{30525C6E-569E-446B-87AC-B1D6CE9FA81C}.Debug|Win32.ActiveCfg = Debug|Win32
+		{30525C6E-569E-446B-87AC-B1D6CE9FA81C}.Debug|Win32.Build.0 = Debug|Win32
+		{30525C6E-569E-446B-87AC-B1D6CE9FA81C}.Release|Win32.ActiveCfg = Release|Win32
+		{30525C6E-569E-446B-87AC-B1D6CE9FA81C}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
